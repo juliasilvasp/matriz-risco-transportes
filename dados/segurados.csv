@@ -1,0 +1,41 @@
+id_segurado,nome,segmento,uf_base
+S001,Transportes Beta Cerrado,alimentos,RS
+S002,Transportes Beta Ipê,farmacêuticos,PR
+S003,Transportes Beta Jequitibá,eletrônicos,BA
+S004,Transportes Beta Pampa,eletrônicos,PR
+S005,Transportes Delta Cerrado,eletrônicos,RJ
+S006,Transportes Delta Pampa,eletrônicos,GO
+S007,Transportes Eta Ipê,carga geral,MG
+S008,Transportes Eta Jequitibá,carga geral,SC
+S009,Transportes Eta Sabiá,alimentos,SC
+S010,Transportes Fi Cerrado,carga geral,RS
+S011,Transportes Fi Pampa,eletrônicos,BA
+S012,Transportes Fi Sabiá,farmacêuticos,GO
+S013,Transportes Iota Cerrado,farmacêuticos,RJ
+S014,Transportes Kappa Jequitibá,eletrônicos,RJ
+S015,Transportes Lambda Jequitibá,autopeças,RJ
+S016,Transportes Lambda Pampa,eletrônicos,RS
+S017,Transportes Mi Jequitibá,carga geral,PR
+S018,Transportes Mi Pampa,farmacêuticos,MG
+S019,Transportes Mi Sabiá,eletrônicos,PR
+S020,Transportes Ni Cerrado,farmacêuticos,SP
+S021,Transportes Ni Ipê,eletrônicos,SP
+S022,Transportes Ni Jequitibá,eletrônicos,SP
+S023,Transportes Psi Cerrado,carga geral,RS
+S024,Transportes Psi Jequitibá,eletrônicos,GO
+S025,Transportes Rho Cerrado,farmacêuticos,GO
+S026,Transportes Rho Sabiá,alimentos,RJ
+S027,Transportes Sigma Cerrado,farmacêuticos,GO
+S028,Transportes Tau Cerrado,carga geral,MG
+S029,Transportes Tau Ipê,alimentos,BA
+S030,Transportes Theta Cerrado,eletrônicos,SC
+S031,Transportes Theta Jequitibá,autopeças,BA
+S032,Transportes Theta Sabiá,alimentos,MG
+S033,Transportes Zeta Ipê,alimentos,RJ
+S034,Transportes Zeta Pampa,eletrônicos,GO
+S035,Transportes Épsilon Ipê,autopeças,RJ
+S036,Transportes Épsilon Jequitibá,autopeças,RJ
+S037,Transportes Épsilon Pampa,carga geral,MG
+S038,Transportes Épsilon Sabiá,alimentos,RJ
+S039,Transportes Ômega Cerrado,autopeças,MG
+S040,Transportes Ômega Sabiá,carga geral,PR

@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# gerados pelo rodar_sql.py (o analise.py usa para conferir)
+resultados/*_sql.csv
